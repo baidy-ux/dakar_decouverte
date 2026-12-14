@@ -1,13 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ocean: #0b4f6c;
-  --color-sable: #fbf5e9;
-  --color-soleil: #fdef42;
+  --color-violet-dk: #5b2a86;
+  --color-beige-dk: #f5eee0;
 }
 
 @layer components {
-  .btn {
-    @apply inline-block rounded-lg px-5 py-3 text-center font-medium focus:outline-4 focus:outline-offset-2 focus:outline-sky-500;
+  .my-btn {
+    @apply inline-block text-center font-medium rounded-full px-6 py-3 border-2 border-violet-dk;
   }
 }
