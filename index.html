@@ -1,21 +1,259 @@
-<body class="bg-beige-dk font-serif text-zinc-700">
-  <header class="bg-white p-4 text-center text-2xl font-bold text-violet-dk">
-    Dakar Découverte
-  </header>
+<!DOCTYPE html>
+<html lang="fr">
 
-  <main class="mx-auto max-w-5xl px-4">
-    <section class="grid grid-cols-1 items-center gap-10 py-12 md:grid-cols-2">
-      <div class="text-center md:text-left">
-        <h1 class="text-4xl font-bold text-violet-dk md:text-6xl">Que découvrir à Dakar ?</h1>
-        <p class="mt-5 text-lg">
-          Culture, loisirs, nature et restauration : trouvez des lieux à visiter dans la région de Dakar.
-        </p>
-      </div>
-      <div class="mx-auto flex h-80 w-64 items-center justify-center rounded-t-full border-8 border-white bg-violet-dk">
-        <div class="size-24 rounded-full bg-beige-dk"></div>
-      </div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dakar Découverte</title>
+
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-sable text-gray-800">
+
+   
+    <header class="px-6 py-4">
+
+        <nav class="max-w-7xl mx-auto bg-white rounded-2xl shadow-sm
+                    px-8 py-5 flex flex-wrap justify-between items-center">
+
+            <h1 class="text-3xl font-bold text-violet-dk">
+                DakarDécouverte
+            </h1>
+
+            <div class="flex flex-wrap gap-6 md:gap-10 font-semibold text-violet-dk">
+
+                <a href="index.html"
+                   class="border-b-2 border-violet-dk pb-2">
+                    Accueil
+                </a>
+
+                <a href="lieux.html" class="hover:underline">
+                    Découvrir
+                </a>
+
+                <a href="proposer.html" class="hover:underline">
+                    Proposer un lieu
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    
+    <section class="max-w-7xl mx-auto px-6 py-10">
+
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+
+            
+            <div>
+
+                <img
+                    src="images/senegal.jpg"
+                    
+                    class="w-full h-80 object-cover rounded-3xl shadow-md"
+                >
+
+            </div>
+
+            <!-- TEXTE -->
+            <div>
+
+                <h2 class="text-4xl font-bold text-violet-dk mb-4">
+                    Bienvenue sur
+                </h2>
+
+                <h1 class="text-4xl md:text-5xl font-bold
+                           text-violet-dk mb-6">
+
+                    Dakar Découverte
+
+                </h1>
+
+                <p class="text-lg text-gray-700 leading-relaxed">
+
+                    Partez à la découverte des merveilles de Dakar !
+                    Explorez les lieux incontournables, les sites
+                    culturels, les espaces naturels et les endroits
+                    qui font la beauté de notre région.
+
+                </p>
+
+            </div>
+
+        </div>
+
     </section>
-  </main>
 
-  <footer class="bg-violet-dk p-6 text-center text-sm text-white">Dakar Découverte</footer>
+
+    <!-- SECTION DES LIEUX -->
+    <section class="max-w-7xl mx-auto px-6 py-10">
+
+        <!-- TITRE -->
+        <div class="flex flex-wrap justify-between items-center mb-8">
+
+            <h2 class="text-3xl font-bold text-violet-dk">
+
+                Quelques lieux à découvrir
+
+            </h2>
+
+            <a href="lieux.html"
+               class="text-violet-dk font-semibold underline hover:text-ocean">
+
+                Voir tous les lieux →
+
+            </a>
+
+        </div>
+
+
+        <!-- CARTES -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+            <!-- CARTE 1 : GOREE -->
+            <div class="bg-white rounded-2xl shadow-md
+                        overflow-hidden hover:shadow-xl transition">
+
+                <img
+                    src="images/goree.jpg"
+                    alt="Île de Gorée"
+                    class="w-full h-48 object-cover"
+                >
+
+                <div class="p-6">
+
+                    <span class="bg-purple-100 text-violet-dk
+                                 px-4 py-2 rounded-full text-sm font-semibold">
+
+                        Culture
+
+                    </span>
+
+                    <h3 class="text-xl font-bold text-violet-dk mt-5">
+
+                        Île de Gorée
+
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Dakar, Sénégal
+                    </p>
+
+                    <p class="text-gray-700 mt-4">
+
+                        Découvrez cette île historique et son
+                        architecture pleine de charme.
+
+                    </p>
+
+                    <a href="detail.html"
+                       class="inline-block mt-5 font-semibold
+                              text-violet-dk hover:underline">
+
+                        En savoir plus →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARTE 2 : MONUMENT -->
+            <div class="bg-white rounded-2xl shadow-md
+                        overflow-hidden hover:shadow-xl transition">
+
+                <img
+                    src="images/renaissance.jpg"
+                    alt="Monument de la Renaissance"
+                    class="w-full h-48 object-cover"
+                >
+
+                <div class="p-6">
+
+                    <span class="bg-purple-100 text-violet-dk
+                                 px-4 py-2 rounded-full text-sm font-semibold">
+
+                        Tourisme
+
+                    </span>
+
+                    <h3 class="text-xl font-bold text-violet-dk mt-5">
+
+                        Monument de la Renaissance
+
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Ouakam, Dakar
+                    </p>
+
+                    <p class="text-gray-700 mt-4">
+
+                        Un monument emblématique qui représente
+                        la renaissance du continent africain.
+
+                    </p>
+
+                    <a href="detail.html"
+                       class="inline-block mt-5 font-semibold
+                              text-violet-dk hover:underline">
+
+                        En savoir plus →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+           <div class="bg-white rounded-2xl shadow-md
+            overflow-hidden hover:shadow-xl transition">
+
+    <img
+        src="images/lac-rose.jpg"
+        alt="Lac Rose"
+        class="w-full h-48 object-cover"
+    >
+
+    <div class="p-6">
+
+        <span class="bg-purple-100 text-violet-dk
+                     px-4 py-2 rounded-full text-sm font-semibold">
+            Nature
+        </span>
+
+        <h3 class="text-xl font-bold text-violet-dk mt-5">
+            Lac Rose
+        </h3>
+
+        <p class="text-gray-500 mt-2">
+             Niague, Sénégal
+        </p>
+
+        <p class="text-gray-700 mt-4">
+            Découvrez ce magnifique lac célèbre pour ses eaux
+            naturellement rosées et ses paysages exceptionnels.
+            Un lieu idéal pour les amoureux de la nature.
+        </p>
+
+        <a href="detail.html"
+           class="inline-block mt-5 font-semibold
+                  text-violet-dk hover:underline">
+            En savoir plus →
+        </a>
+
+    </div>
+
+</div>
+        </div>
+    </section>
 </body>
+</html>
