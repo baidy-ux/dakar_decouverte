@@ -11,6 +11,8 @@
     --color-sky-500: oklch(68.5% 0.169 237.323);
     --color-purple-100: oklch(94.6% 0.033 307.174);
     --color-purple-200: oklch(90.2% 0.063 306.703);
+    --color-purple-300: oklch(82.7% 0.119 306.383);
+    --color-purple-800: oklch(43.8% 0.218 303.724);
     --color-gray-500: oklch(55.1% 0.027 264.364);
     --color-gray-600: oklch(44.6% 0.03 256.802);
     --color-gray-700: oklch(37.3% 0.034 259.733);
@@ -335,6 +337,9 @@
   .bg-sable {
     background-color: var(--color-sable);
   }
+  .bg-violet-dk {
+    background-color: var(--color-violet-dk);
+  }
   .bg-white {
     background-color: var(--color-white);
   }
@@ -433,6 +438,9 @@
   .text-violet-dk {
     color: var(--color-violet-dk);
   }
+  .text-white {
+    color: var(--color-white);
+  }
   .underline {
     text-decoration-line: underline;
   }
@@ -450,6 +458,9 @@
     transition-duration: var(--tw-duration, var(--default-transition-duration));
   }
   @media (hover: hover) {
+    .hover\:bg-purple-800:hover {
+      background-color: var(--color-purple-800);
+    }
     .hover\:bg-violet-dk:hover {
       background-color: var(--color-violet-dk);
     }
@@ -470,6 +481,9 @@
   .focus\:border-violet-dk:focus {
     border-color: var(--color-violet-dk);
   }
+  .focus\:bg-purple-800:focus {
+    background-color: var(--color-purple-800);
+  }
   .focus\:bg-violet-dk:focus {
     background-color: var(--color-violet-dk);
   }
@@ -485,6 +499,9 @@
   }
   .focus\:ring-purple-200:focus {
     --tw-ring-color: var(--color-purple-200);
+  }
+  .focus\:ring-purple-300:focus {
+    --tw-ring-color: var(--color-purple-300);
   }
   .focus\:outline-none:focus {
     --tw-outline-style: none;
