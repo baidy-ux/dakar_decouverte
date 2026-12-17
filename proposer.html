@@ -67,7 +67,33 @@
                               focus:border-violet-dk focus:outline-none focus:ring-4 focus:ring-purple-200">
             </div>
 
-            <!-- LES AUTRES CHAMPS ICI -->
+                        <!-- DESCRIPTION -->
+            <div>
+                <label for="description" class="block font-semibold text-violet-dk">Description *</label>
+                <textarea id="description" name="description" rows="5" required
+                          placeholder="Décrivez le lieu en quelques phrases"
+                          class="mt-2 w-full rounded-xl border-2 border-purple-200 px-4 py-3
+                                 focus:border-violet-dk focus:outline-none focus:ring-4 focus:ring-purple-200"></textarea>
+            </div>
+
+            <!-- IMAGE -->
+            <div>
+                <label for="image" class="block font-semibold text-violet-dk">Adresse de l’image (facultatif)</label>
+                <input type="url" id="image" name="image" placeholder="https://..."
+                       class="mt-2 w-full rounded-xl border-2 border-purple-200 px-4 py-3
+                              focus:border-violet-dk focus:outline-none focus:ring-4 focus:ring-purple-200">
+            </div>
+
+            <!-- HORAIRES -->
+            <div>
+                <label for="horaires" class="block font-semibold text-violet-dk">Horaires ou indication *</label>
+                <input type="text" id="horaires" name="horaires" required
+                       placeholder="Ex. : Ouvert tous les jours de 9h à 18h"
+                       class="mt-2 w-full rounded-xl border-2 border-purple-200 px-4 py-3
+                              focus:border-violet-dk focus:outline-none focus:ring-4 focus:ring-purple-200">
+            </div>
+
+            <!-- BOUTON ICI -->
 
         </form>
     </main>
